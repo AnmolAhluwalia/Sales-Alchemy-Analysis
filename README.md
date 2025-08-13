@@ -42,6 +42,3 @@ Dashboard of Performance Tracking of sales for quick view:
 ![image](https://user-images.githubusercontent.com/106775145/209099717-295fd41e-fffc-4bdb-83ab-a50bbef24b86.png)
 
 
-
-
-# Sales-Alchemy-Analysis
